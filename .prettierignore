@@ -1,0 +1,7 @@
+node_modules
+coverage
+.pnpm-store
+.corepack
+Microsoft
+dev
+*.log

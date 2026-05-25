@@ -1,0 +1,58 @@
+{
+  "name": "briefing",
+  "version": "0.0.4",
+  "type": "module",
+  "packageManager": "pnpm@10.27.0",
+  "description": "Lightweight terminal logger for CLI, build, and release tools.",
+  "engines": {
+    "node": ">=22",
+    "pnpm": "=10.27.0"
+  },
+  "scripts": {
+    "demo": "tsx demo.ts",
+    "build": "auk build-js",
+    "test": "vitest run src/__tests__",
+    "test:coverage": "vitest run src/__tests__ --coverage",
+    "typecheck": "tsc --noEmit --skipLibCheck",
+    "format": "prettier --write --ignore-path .prettierignore \"package.json\" \"*.{md,json,ts}\" \"docs/**/*.md\" \"src/**/*.ts\" \"dist/**/*.{js,mjs,cjs,d.ts}\""
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs",
+      "default": "./dist/index.js"
+    }
+  },
+  "author": "chentao.arthur",
+  "license": "MIT",
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "logger",
+    "terminal",
+    "cli",
+    "build",
+    "release"
+  ],
+  "dependencies": {
+    "yaml": "^2.9.0",
+    "shiki": "^4.1.0",
+    "aidly": "^1.37.0",
+    "ci-info": "^4.4.0",
+    "is-unicode-supported": "^2.1.0",
+    "log-update": "^8.0.0",
+    "chalk": "^5.6.2",
+    "string-width": "^8.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.17.0",
+    "@vitest/coverage-v8": "4.1.7",
+    "auklet": "^0.0.19",
+    "prettier": "^3.8.3",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.7"
+  }
+}
